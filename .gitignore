@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.streamlit/secrets.toml
+# Datos de clientes: no subirlos al repositorio
+*.xlsx
+*.csv
+expediente*.json
+*.docx
